@@ -4,3 +4,4 @@
 
 ## Entrega 2:
 * PGP: [[Descargar]](https://github.com/fernando-dc/HomeSwitchHome/raw/master/Documentos/IS2_PGP.doc) [[Link al repositorio]](https://github.com/fernando-dc/HomeSwitchHome/blob/master/Documentos/IS2_PGP.doc)
+* Diseño de Datos: [[Descargar]](https://github.com/fernando-dc/HomeSwitchHome/raw/master/Documentos/Dise%C3%B1o%20de%20datos.pdf) [[Link al repositorio]](https://github.com/fernando-dc/HomeSwitchHome/blob/master/Documentos/Dise%C3%B1o%20de%20datos.pdf) [[PDF más legible]](https://github.com/fernando-dc/HomeSwitchHome/blob/master/Documentos/IngSoft2_DiagramaER.pdf)
